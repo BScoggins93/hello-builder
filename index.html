@@ -96,6 +96,13 @@
   .card div { padding: 1.4rem 1.5rem 1.6rem; }
   .card h3 { font-size: 1.35rem; line-height: 1.25; }
   .card p { margin-top: .35rem; color: var(--slate); }
+  .card .open {
+    display: inline-block; margin-top: .9rem; padding-block: .4rem;
+    color: var(--navy); font-weight: 700;
+    text-decoration: underline; text-decoration-color: var(--accent);
+    text-decoration-thickness: 3px; text-underline-offset: 6px;
+  }
+  .card .open:hover { text-decoration-color: var(--navy); }
   .line { fill: none; stroke: var(--white); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
   .dot { fill: var(--accent); }
 
@@ -144,11 +151,15 @@
       <ul class="cards">
         <li class="card">
           <svg viewBox="0 0 300 150" aria-hidden="true">
-            <rect class="line" x="100" y="40" width="100" height="70" rx="8"/>
-            <path class="line" d="M100 60h100M116 78h40M116 93h26"/>
-            <circle class="dot" cx="180" cy="86" r="8"/>
+            <path class="line" d="M150 116c-14-10-32-13-52-11V60c20-2 38 1 52 11 14-10 32-13 52-11v45c-20-2-38 1-52 11zM150 71v45"/>
+            <path class="dot" d="M157 18a19 19 0 1 0 14 29 16 16 0 0 1-14-29z"/>
+            <path class="line" d="M112 34v8M108 38h8M196 28v8M192 32h8"/>
           </svg>
-          <div><h3>Coming soon</h3><p>This spot is saved for a website.</p></div>
+          <div>
+            <h3>Bedtime in Lanternfold</h3>
+            <p>A free bedtime story app with 13 read-aloud Bible-lesson adventures where your child is the hero. Put in their name and the stories fill it in. No ads, no accounts, and names stay on your phone.</p>
+            <a class="open" href="https://lanternfold-stories.pages.dev/">Open the stories</a>
+          </div>
         </li>
         <li class="card">
           <svg viewBox="0 0 300 150" aria-hidden="true">
